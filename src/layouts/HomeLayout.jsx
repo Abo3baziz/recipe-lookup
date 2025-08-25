@@ -1,5 +1,6 @@
 import { Outlet } from 'react-router';
 import Navbar from '../components/Navbar';
+import Footer from '../components/Footer';
 
 function HomeLayout() {
   return (
@@ -8,6 +9,7 @@ function HomeLayout() {
       <div className="grow flex justify-center place-items-center">
         <Outlet />
       </div>
+      <Footer />
     </main>
   );
 }
