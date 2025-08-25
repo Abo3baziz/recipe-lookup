@@ -1,5 +1,5 @@
-import { Form, useActionData, useNavigation } from 'react-router';
-import Recipe from '../components/Recipe';
+import { Form, useActionData } from 'react-router';
+import Item from '../components/Item';
 
 export async function action({ request }) {
   const formData = await request.formData();
@@ -35,7 +35,7 @@ function Home() {
       {data && data.results && (
         <ul className="grid grid-cols-2 gap-10 mt-5 place-items-center">
           {data.results.map((r) => (
-            <Recipe key={r.id} name={r.title} img={r.image} />
+            <Item key={r.id} name={r.title} img={r.image} id={r.id} />
           ))}
         </ul>
       )}
