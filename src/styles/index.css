@@ -1,5 +1,9 @@
+@import 'tailwindcss';
+
 :root {
   --nav-bar: #99f2bd;
   --btn: #4de88b;
   --input-color: #ece6f0;
+  --card-bg: #eeeeee;
+  --hover-btn: #297712;
 }
